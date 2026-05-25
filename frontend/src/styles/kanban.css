@@ -1,0 +1,154 @@
+/* ============================================
+   KANBAN BOARD — Vista de detalle de posición
+   ============================================ */
+
+.kanban-container {
+    min-height: 100vh;
+    background-color: #dcdcdc;
+    padding: 30px 40px;
+}
+
+.kanban-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.back-button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+    padding: 4px 8px;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.back-button:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.position-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.kanban-board {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    overflow-x: auto;
+    padding-bottom: 20px;
+}
+
+.kanban-column {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    min-height: 350px;
+}
+
+.kanban-column-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 16px;
+}
+
+.kanban-column-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 250px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+    padding: 4px;
+}
+
+.kanban-column-content.dragging-over {
+    background-color: #e8f4fd;
+}
+
+.candidate-card {
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    padding: 14px 16px;
+    cursor: grab;
+    transition: box-shadow 0.2s ease, transform 0.1s ease;
+    user-select: none;
+}
+
+.candidate-card:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.candidate-card.is-dragging {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    transform: rotate(2deg);
+    cursor: grabbing;
+}
+
+.candidate-name {
+    font-size: 16px;
+    font-weight: 500;
+    color: #1a1a1a;
+    margin-bottom: 6px;
+}
+
+.candidate-score {
+    display: flex;
+    gap: 2px;
+}
+
+.score-dot {
+    color: #2ecc40;
+    font-size: 18px;
+    line-height: 1;
+}
+
+.kanban-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #dcdcdc;
+}
+
+/* ============================================
+   RESPONSIVE — Móvil
+   ============================================ */
+@media (max-width: 768px) {
+    .kanban-container {
+        padding: 16px;
+    }
+
+    .kanban-header {
+        margin-bottom: 20px;
+    }
+
+    .position-title {
+        font-size: 20px;
+    }
+
+    .kanban-board {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .kanban-column {
+        min-width: 100%;
+        max-width: 100%;
+        min-height: auto;
+    }
+
+    .kanban-column-content {
+        min-height: 80px;
+    }
+}

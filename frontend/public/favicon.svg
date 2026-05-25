@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <title>LTI</title>
+  <!-- Isotipo LTI: dos cuadrados redondeados entrelazados (azul + naranja) -->
+  <g transform="rotate(-18 50 50)">
+    <!-- Cuadrado naranja (detrás, abajo-derecha) -->
+    <rect x="38" y="38" width="46" height="46" rx="13" fill="#FFA51E"/>
+    <!-- Cuadrado azul (delante, arriba-izquierda) -->
+    <rect x="16" y="16" width="46" height="46" rx="13" fill="#1E1BB8"/>
+    <!-- Detalle: círculo naranja (negativo característico de la marca) -->
+    <circle cx="44" cy="60" r="9" fill="#FFA51E"/>
+  </g>
+</svg>
